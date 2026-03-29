@@ -1,0 +1,6 @@
+.env
+__pycache__/
+temp_audio/
+feedback.db
+venv/
+.venv/

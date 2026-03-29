@@ -1,0 +1,9 @@
+streamlit
+plotly
+python-dotenv
+requests
+pydub
+pandas
+pydantic
+tenacity
+imageio-ffmpeg
