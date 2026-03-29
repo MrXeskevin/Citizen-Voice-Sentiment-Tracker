@@ -1,0 +1,10 @@
+streamlit>=1.40.0
+requests>=2.31.0
+pydub>=0.25.1
+pydantic>=2.9.0
+SQLAlchemy>=2.0.30
+plotly>=5.24.0
+streamlit-mic-recorder>=0.0.3
+python-dotenv>=1.0.1
+pandas>=2.2.3
+ffmpeg-python>=0.2.0

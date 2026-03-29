@@ -1,0 +1,8 @@
+.env
+audio_temp/
+venv/
+__pycache__/
+*.db
+docs/
+venv/
+.venv/
